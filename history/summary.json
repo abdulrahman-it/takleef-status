@@ -5,18 +5,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/takleef.card-line.com.ico",
     "slug": "mnst-altkalyf",
     "status": "down",
-    "uptime": "99.99%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "99.99%",
+    "uptime": "79.73%",
+    "uptimeDay": "79.73%",
+    "uptimeWeek": "79.73%",
+    "uptimeMonth": "79.73%",
+    "uptimeYear": "79.73%",
     "time": 761,
     "timeDay": 761,
     "timeWeek": 761,
     "timeMonth": 761,
     "timeYear": 761,
     "dailyMinutesDown": {
-      "2026-12-18": 0
+      "2026-12-18": 170
     }
   }
 ]
