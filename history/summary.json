@@ -4,21 +4,21 @@
     "url": "https://takleef.card-line.com/login",
     "icon": "https://icons.duckduckgo.com/ip3/takleef.card-line.com.ico",
     "slug": "mnst-altkalyf",
-    "status": "down",
-    "uptime": "74.30%",
-    "uptimeDay": "88.40%",
-    "uptimeWeek": "74.30%",
-    "uptimeMonth": "74.30%",
-    "uptimeYear": "74.30%",
-    "time": 972,
-    "timeDay": 777,
-    "timeWeek": 972,
-    "timeMonth": 972,
-    "timeYear": 972,
+    "status": "up",
+    "uptime": "73.54%",
+    "uptimeDay": "85.85%",
+    "uptimeWeek": "73.54%",
+    "uptimeMonth": "73.54%",
+    "uptimeYear": "73.54%",
+    "time": 920,
+    "timeDay": 759,
+    "timeWeek": 920,
+    "timeMonth": 920,
+    "timeYear": 920,
     "dailyMinutesDown": {
       "2026-12-18": 741,
       "2026-12-19": 167,
-      "2026-12-20": 0
+      "2026-12-20": 37
     }
   }
 ]
